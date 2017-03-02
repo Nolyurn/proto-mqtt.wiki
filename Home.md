@@ -4,7 +4,7 @@ Welcome to the proto-mqtt wiki!
 
 Here you'll find API references for the client classes :
 
-- [[Admin|Admin]]
-- [[Moderator|Moderator]]
-- [[Client|Client]]
+- [[Admin|api-::-Admin]]
+- [[Moderator|api-::-Moderator]]
+- [[Client|api-::-Client]]
 
